@@ -1,0 +1,11 @@
+
+Extracted Parameters:
+a = 3
+b = 3
+f(n) = n^2
+
+Applicable Master Theorem Case:
+Case 3
+
+Time Complexity:
+Theta(n^2)
